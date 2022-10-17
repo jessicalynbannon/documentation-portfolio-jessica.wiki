@@ -12,3 +12,5 @@ Test material:
 
 ![black and white cat with paws out in front of it](https://github.com/jessicalynbannon/documentation-portfolio-jessica/blob/main/manja-vitolic-gKXKBY-C-Dk-unsplash.jpg)
 
+
+Questions? Email me at [bannonjessicalyn@gmail.com](mailto:bannonjessicalyn@gmail.com)

@@ -9,3 +9,6 @@ Test material:
 ---|---|---|
 |col1text| col2text| col3text|
 |col1text2 | col2text2 | col3text2|
+
+![black and white cat face](https://github.com/jessicalynbannon/documentation-portfolio-jessica/blob/main/manja-vitolic-gKXKBY-C-Dk-unsplash.jpg)
+

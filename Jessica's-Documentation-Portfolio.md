@@ -16,6 +16,7 @@
 ***
 
 **How to Use a Calculator App**
+
 The calculator application on a mobile device performs basic mathematical functions. 
 
 Follow the steps below to calculate the cost of a cup of coffee and a sandwich:
@@ -29,6 +30,7 @@ Follow the steps below to calculate the cost of a cup of coffee and a sandwich:
 7. The total amount will appear at the top.
 
 Troubleshooting
+
 If you enter an incorrect number or symbol:
 1. Tap the "AC" button at the top right of the keypad.
 2. Re-enter your calculation, following the steps above

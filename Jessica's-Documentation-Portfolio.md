@@ -17,7 +17,7 @@
 
 **How to Use a Calculator App**
 
-The calculator application on a mobile device performs basic mathematical functions. 
+The calculator application on a mobile device performs mathematical functions. 
 
 Follow the steps below to calculate the cost of a cup of coffee and a sandwich:
 

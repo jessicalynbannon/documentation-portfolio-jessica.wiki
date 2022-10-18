@@ -41,7 +41,7 @@ If you enter an incorrect number or symbol:
 
 
 
-### Test material:
+### Test material
 
 | Column 1 | Column 2 | Column 3|
 ---|---|---|
